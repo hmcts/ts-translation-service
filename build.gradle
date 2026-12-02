@@ -22,8 +22,7 @@ group = 'uk.gov.hmcts.reform'
 version = '0.0.1'
 
 ext {
-
-  set('springCloudVersion', '2025.1.4')
+  set('springCloudVersion', '2025.1.5')
   set('snakeyaml.version', '2.6')
   set('log4j2.version', '2.26.1')
   appInsightsVersion  = '2.6.4'
@@ -301,7 +300,7 @@ dependencies {
   integrationTestRuntimeOnly "io.jsonwebtoken:jjwt-impl:${jjwt}"
   integrationTestRuntimeOnly "io.jsonwebtoken:jjwt-jackson:${jjwt}"
   integrationTestImplementation "com.pivovarit:throwing-function:1.6.1"
-  integrationTestImplementation "org.wiremock.integrations:wiremock-spring-boot:4.4.2"
+  integrationTestImplementation "org.wiremock.integrations:wiremock-spring-boot:4.4.3"
   integrationTestImplementation "org.testcontainers:postgresql:${testcontainers}"
 
   functionalTestImplementation sourceSets.main.runtimeClasspath
