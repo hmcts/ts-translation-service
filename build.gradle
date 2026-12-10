@@ -83,7 +83,7 @@ tasks.withType(JavaExec).configureEach {
 }
 
 checkstyle {
-  toolVersion = '14.3.0'
+  toolVersion = '14.5.0'
 }
 
 tasks.withType(Checkstyle).configureEach {
