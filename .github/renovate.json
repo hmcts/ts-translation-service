@@ -10,11 +10,22 @@
   "platformAutomerge": false,
   "packageRules": [
     {
+      "description": "Look up HMCTS Maven artifacts and Gradle plugins directly in Azure Artifacts",
+      "matchDatasources": ["maven"],
+      "matchPackageNames": [
+        "/^com\\.github\\.hmcts[.:]/",
+        "uk.gov.hmcts.java:uk.gov.hmcts.java.gradle.plugin"
+      ],
+      "registryUrls": [
+        "https://pkgs.dev.azure.com/hmcts/Artifacts/_packaging/hmcts-lib/maven/v1"
+      ]
+    },
+    {
       "description": "Always update BEFTA dependencies to latest stable release",
       "matchManagers": ["gradle"],
       "matchDepNames": [
-        "ccd-test-definitions",
-        "befta-fw"
+        "com.github.hmcts:ccd-test-definitions",
+        "com.github.hmcts:befta-fw"
       ],
       "allowedVersions": "/^[0-9]+\\.[0-9]+\\.[0-9]+$/",
       "prPriority": 100,
