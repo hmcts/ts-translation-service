@@ -230,7 +230,7 @@ dependencies {
 
   // HMCTS
   implementation "com.github.hmcts:service-auth-provider-java-client:6.1.2"
-  implementation "com.github.hmcts:idam-java-client:4.0.0"
+  implementation "com.github.hmcts:idam-java-client:4.1.0-CCD-8220"
   implementation "com.github.hmcts.java-logging:logging:8.0.0"
 
   implementation "com.auth0:java-jwt:4.6.1"
